@@ -1,10 +1,12 @@
+
+
 # Clear Expired Cache Files
 
 [![Latest Stable Version](https://img.shields.io/github/release/arifhp86/laravel-clear-expired-cache-file.svg?style=flat-square)](https://github.com/arifhp86/laravel-clear-expired-cache-file/releases)
 [![MIT Licensed](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat-square)](LICENSE.md)
 [![Total Downloads](https://img.shields.io/packagist/dt/arifhp86/laravel-clear-expired-cache-file.svg?style=flat-square)](https://packagist.org/packages/arifhp86/laravel-clear-expired-cache-file)
 
-When you use the `file` cache driver, you may have noticed that the cache files are never deleted automatically. They are overwritten when the cache is refreshed which is good, but if there is some randomness in you cache keys, or for some other reason some of your cache files are never touched again, they will stay on your server forever. This package helps you to get rid of these lingering files.
+When you use the `file` cache driver, you may have noticed that the cache files are never deleted automatically. They are overwritten when the cache is refreshed which is good, but if there is some randomness in your cache keys, or for some other reason some of your cache files are never touched again, they will stay on your server forever. This package helps you to get rid of these lingering files.
 
 This package only adds one artisan command: `php artisan cache:clear-expired` and it will delete all cache files that has already been expired.
 
